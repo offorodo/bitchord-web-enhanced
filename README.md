@@ -2,7 +2,7 @@
 
 An unofficial enhancement bundle for the BitChord web player.
 
-**Web player:** https://bitchord.in  
+**Web player:** https://bitchord-8bw.pages.dev/home
 **Upstream project:** https://github.com/kushagrasinghx/BitChord
 
 ## Features
