@@ -1,5 +1,16 @@
 # BitChord Web Enhanced
 
+<table>
+  <tr>
+    <td><img src="assets/screenshots/now-playing.png" alt="Now playing and sound source options" width="100%"></td>
+    <td><img src="assets/screenshots/history-export.png" alt="Listening history and CSV export" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/quality-addons.png" alt="Quality add-on manager" width="100%"></td>
+    <td><img src="assets/screenshots/scrobbling-settings.png" alt="ListenBrainz and Last.fm settings" width="100%"></td>
+  </tr>
+</table>
+
 An unofficial browser-extension enhancement for the [BitChord](https://github.com/kushagrasinghx/BitChord) music player.
 
 This project adds listening-history tools, music scrobbling integrations, and controls for managing HQ audio add-ons. It is intended for people who already use BitChord and want a few extra features without changing the BitChord application itself.
